@@ -1,0 +1,16 @@
+langchain
+langchain-groq
+langchain-community
+langchain-core
+langchain-huggingface
+langgraph
+python-dotenv
+faiss-cpu
+sentence-transformers
+pydantic
+bs4
+wikipedia
+arxiv
+fitz
+pymupdf
+frontend
